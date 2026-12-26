@@ -48,7 +48,7 @@ resolve it to this fork under the hood.
 
 You can also pin to a specific branch or commit:
 ```bash
-npm install github:USERNAME/REPO#main
+npm install github:QianFvcK/QianFvcKBail#main
 ```
 
 ## Import
