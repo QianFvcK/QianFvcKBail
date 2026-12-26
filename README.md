@@ -25,7 +25,7 @@ npm install qianfvck-baileys
 
 Directly from GitHub:
 ```bash
-npm install github:USERNAME/REPO
+npm install github:QianFvcK/QianFvcKBail
 ```
 
 Or add it to your `package.json` manually:
